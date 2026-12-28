@@ -9,7 +9,7 @@
         <version>4.2.1</version>
         <relativePath/>
     </parent>
-    <groupId>com.muharremkonca</groupId>
+    <groupId>com.personel</groupId>
     <artifactId>restclient-migration</artifactId>
     <version>1.0.0-SNAPSHOT</version>
     <name>restclient-migration</name>
